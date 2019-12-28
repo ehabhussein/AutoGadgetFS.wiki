@@ -1,3 +1,4 @@
+<pre>
 IMPORTS:
 import xmltodict
 import platform
@@ -15,7 +16,7 @@ import usb.core
 import usb.util
 import pika
 -----------------------------------------------------------------------------
-<pre>Module libagfs
+Module libagfs
 --------------
 
 Variables
